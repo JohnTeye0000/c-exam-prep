@@ -1,0 +1,1758 @@
+[
+ {
+  "sec": "2.6",
+  "num": 2,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v802145be4f82.c:9:13: error: expected identifier or '('\n    9 |         int SCALE = 20;\n      |             ^\nC:\\Users\\USER\\Down",
+  "key": "Prints 20"
+ },
+ {
+  "sec": "7.1",
+  "num": 12,
+  "status": "ran",
+  "out": "Hello World!",
+  "rc": 0,
+  "key": "Hello World!",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 13,
+  "status": "ran",
+  "out": "7",
+  "rc": 0,
+  "key": "7",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 14,
+  "status": "ran",
+  "out": "25",
+  "rc": 0,
+  "key": "25",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 15,
+  "status": "ran",
+  "out": "5 ",
+  "rc": 0,
+  "key": "5",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 16,
+  "status": "ran",
+  "out": "8 9 ",
+  "rc": 0,
+  "key": "8 9",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 17,
+  "status": "ran",
+  "out": "20",
+  "rc": 0,
+  "key": "20",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 18,
+  "status": "ran",
+  "out": "25",
+  "rc": 0,
+  "key": "25",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 19,
+  "status": "ran",
+  "out": "AB",
+  "rc": 0,
+  "key": "AB",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 20,
+  "status": "ran",
+  "out": "6",
+  "rc": 0,
+  "key": "6",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 21,
+  "status": "ran",
+  "out": "12.57",
+  "rc": 0,
+  "key": "12.57",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 22,
+  "status": "ran",
+  "out": "1 2 3 ",
+  "rc": 0,
+  "key": "1 2 3",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 23,
+  "status": "ran",
+  "out": "1",
+  "rc": 0,
+  "key": "1",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 24,
+  "status": "ran",
+  "out": "8",
+  "rc": 0,
+  "key": "8",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.1",
+  "num": 25,
+  "status": "ran",
+  "out": "Hello",
+  "rc": 0,
+  "key": "Hello",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 6,
+  "status": "ran",
+  "out": "10",
+  "rc": 0,
+  "key": "10",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 7,
+  "status": "ran",
+  "out": "5",
+  "rc": 0,
+  "key": "5",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 8,
+  "status": "ran",
+  "out": "1",
+  "rc": 0,
+  "key": "1",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 10,
+  "status": "ran",
+  "out": "50",
+  "rc": 0,
+  "key": "50",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 11,
+  "status": "ran",
+  "out": "10",
+  "rc": 0,
+  "key": "10",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 13,
+  "status": "ran",
+  "out": "7",
+  "rc": 0,
+  "key": "7",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 14,
+  "status": "ran",
+  "out": "i = 1, j = 2\n",
+  "rc": 0,
+  "key": "i = 1, j = 2",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 15,
+  "status": "ran",
+  "out": "10 5",
+  "rc": 0,
+  "key": "10 5",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 16,
+  "status": "ran",
+  "out": "7 3 3 7",
+  "rc": 0,
+  "key": "7 3 3 7",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 17,
+  "status": "ran",
+  "out": "99",
+  "rc": 0,
+  "key": "99",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 18,
+  "status": "ran",
+  "out": "10 5",
+  "rc": 0,
+  "key": "10 5",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.2",
+  "num": 19,
+  "status": "ran",
+  "out": "12 7",
+  "rc": 0,
+  "key": "12 7",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.3",
+  "num": 5,
+  "status": "ran",
+  "out": "10 20",
+  "rc": 0,
+  "key": "10 20",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.3",
+  "num": 6,
+  "status": "ran",
+  "out": "5 5 ",
+  "rc": 0,
+  "key": "5 5",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.3",
+  "num": 7,
+  "status": "ran",
+  "out": "50 60",
+  "rc": 0,
+  "key": "50 60",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.3",
+  "num": 8,
+  "status": "ran",
+  "out": "200 100",
+  "rc": 0,
+  "key": "200 100",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.4",
+  "num": 3,
+  "status": "ran",
+  "out": "1 2 3 ",
+  "rc": 0,
+  "key": "1 2 3",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.4",
+  "num": 4,
+  "status": "ran",
+  "out": "0 0 ",
+  "rc": 0,
+  "key": "0 0",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.4",
+  "num": 5,
+  "status": "ran",
+  "out": "6 7",
+  "rc": 0,
+  "key": "6 7",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.4",
+  "num": 6,
+  "status": "ran",
+  "out": "1 2 3",
+  "rc": 0,
+  "key": "1 2 3",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.5",
+  "num": 1,
+  "status": "ran",
+  "out": "8",
+  "rc": 0,
+  "key": "8",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "7.5",
+  "num": 11,
+  "status": "ran",
+  "out": "6",
+  "rc": 0,
+  "key": "6",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "7.5",
+  "num": 12,
+  "status": "ran",
+  "out": "3 2 1 ",
+  "rc": 0,
+  "key": "3 2 1",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.5",
+  "num": 13,
+  "status": "ran",
+  "out": "24",
+  "rc": 0,
+  "key": "24",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "7.6",
+  "num": 8,
+  "status": "compile_error",
+  "detail": "lld-link: error: undefined symbol: WinMain\n>>> referenced by C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\ziglang\\lib\\libc\\mingw\\crt\\crtexewin.c:62\n>>>               libming",
+  "key": "A"
+ },
+ {
+  "sec": "9.2",
+  "num": 24,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vf90f7d710173.c:9:8: error: a parameter list without types is only allowed in a function definition\n    9 | strcat(mainStr,add);",
+  "key": "Hello World"
+ },
+ {
+  "sec": "10.2",
+  "num": 14,
+  "status": "ran",
+  "out": "nullp nullq\n",
+  "rc": 0,
+  "key": "nullp nullq",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.2",
+  "num": 16,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vd47a8d6fa976.c:6:29: error: operand of type 'void' where arithmetic or pointer type is required\n    6 |         printf(\"%d\\n\", ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.2",
+  "num": 18,
+  "status": "ran",
+  "out": "0.000000\n",
+  "rc": 0,
+  "key": "0.000000",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.2",
+  "num": 19,
+  "status": "ran",
+  "out": "00007FF663C17058\n00007FF663C17058\n ",
+  "rc": 18,
+  "key": "Same address",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.2",
+  "num": 20,
+  "status": "ran",
+  "out": "10\n",
+  "rc": 0,
+  "key": "10",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.2",
+  "num": 21,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v49cd5725c9e0.c:7:12: error: cannot assign to variable 'ptr' with const-qualified type 'int *const'\n    7 |         ptr++;\n     ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.2",
+  "num": 22,
+  "status": "ran",
+  "out": "10\n",
+  "rc": 0,
+  "key": "10",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.2",
+  "num": 23,
+  "status": "ran",
+  "out": "000000953B7FF954\n000000953B7FF958\n ",
+  "rc": 0,
+  "key": "0xbfd605e8 0xbfd605ec",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.2",
+  "num": 25,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v4990b3383e80.c:5:20: error: cannot take the address of an rvalue of type 'int'\n    5 |         int *ptr = &5;\n      |          ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.2",
+  "num": 26,
+  "status": "ran",
+  "out": "11,11/n",
+  "rc": 0,
+  "key": "11,11",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.2",
+  "num": 27,
+  "status": "ran",
+  "out": "0\n",
+  "rc": 0,
+  "key": "0",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.3",
+  "num": 4,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v355ed7ca5b2f.c:6:17: error: expression is not assignable\n    6 |         foo((&i)++);\n      |             ~~~~^\n1 error generat",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.3",
+  "num": 6,
+  "status": "ran",
+  "out": "10\n",
+  "rc": 0,
+  "key": "10",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.3",
+  "num": 8,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\veba937a58404.c:6:13: error: incompatible pointer types passing 'int *' to parameter of type 'float *' [-Wincompatible-pointer-t",
+  "key": "0.000000"
+ },
+ {
+  "sec": "10.3",
+  "num": 10,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vb8c3f6cb54a1.c:8:6: error: conflicting types for 'foo'\n    8 | void foo(int *p)\n      |      ^\nC:\\Users\\USER\\Downloads\\programm",
+  "key": "2 97"
+ },
+ {
+  "sec": "10.3",
+  "num": 12,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vf9aa60331528.c:9:6: error: conflicting types for 'foo'\n    9 | void foo(int **p)\n      |      ^\nC:\\Users\\USER\\Downloads\\program",
+  "key": "2 2"
+ },
+ {
+  "sec": "10.3",
+  "num": 13,
+  "status": "ran",
+  "out": "5 6\n",
+  "rc": 0,
+  "key": "5 6",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.3",
+  "num": 14,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v70a013603843.c:9:6: error: conflicting types for 'foo'\n    9 | void foo(int *const *p)\n      |      ^\nC:\\Users\\USER\\Downloads\\p",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.3",
+  "num": 15,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v6aa5872fedf5.c:11:11: error: incompatible pointer types passing 'int (*)[5]' to parameter of type 'int *' [-Wincompatible-point",
+  "key": "6 5 3 0 0"
+ },
+ {
+  "sec": "10.3",
+  "num": 16,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vc650fb9cc4dc.c:10:6: error: conflicting types for 'foo'\n   10 | void foo(int **const p)\n      |      ^\nC:\\Users\\USER\\Downloads\\",
+  "key": "11 11 Undefined-value"
+ },
+ {
+  "sec": "10.3",
+  "num": 17,
+  "status": "ran",
+  "out": "6 5\n",
+  "rc": 4,
+  "key": "6 5",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.3",
+  "num": 18,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v30f318d1a114.c:9:6: error: conflicting types for 'foo'\n    9 | void foo(int **p)\n      |      ^\nC:\\Users\\USER\\Downloads\\program",
+  "key": "11 11"
+ },
+ {
+  "sec": "10.3",
+  "num": 19,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v5e91569fbfc1.c:9:12: error: too few arguments to function call, expected 2, have 1\n    9 |         m(a);\n      |         ~  ^\nC",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.3",
+  "num": 21,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vef73cb94ef83.c:9:14: error: too many arguments to function call, expected single argument 'p', have 2 arguments\n    9 |        ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.4",
+  "num": 13,
+  "status": "ran",
+  "out": "0000002A4F1FF9DC\t0000002A4F1FF9DC",
+  "rc": 0,
+  "key": "Same address is printed.",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.4",
+  "num": 14,
+  "status": "ran",
+  "out": "1\n",
+  "rc": 0,
+  "key": "1",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 15,
+  "status": "ran",
+  "out": "00007FF7DE48A000\t00007FF7DE48A000",
+  "rc": 33,
+  "key": "Same address is printed",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.4",
+  "num": 16,
+  "status": "ran",
+  "out": "5\n",
+  "rc": 0,
+  "key": "5",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 17,
+  "status": "ran",
+  "out": "h\te",
+  "rc": 3,
+  "key": "h e",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 19,
+  "status": "ran",
+  "out": "l\te",
+  "rc": 3,
+  "key": "l e",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 21,
+  "status": "ran",
+  "out": "e\te",
+  "rc": 3,
+  "key": "e e",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 23,
+  "status": "ran",
+  "out": "10 1 ",
+  "rc": 0,
+  "key": "10 1",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 25,
+  "status": "ran",
+  "out": "2\n",
+  "rc": 0,
+  "key": "2",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.4",
+  "num": 27,
+  "status": "ran",
+  "out": "2 -61103872\n",
+  "rc": 0,
+  "key": "2 somegarbagevalue",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.4",
+  "num": 28,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vc7e5f571ade7.c:6:11: error: array type 'int[4]' is not assignable\n    6 |         p = ary;\n      |         ~ ^\n1 error generate",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 1,
+  "status": "ran",
+  "out": "116",
+  "rc": 0,
+  "key": "116",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.5",
+  "num": 2,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v8d2bbd99f18b.c:5:21: error: invalid operands to binary expression ('char *' and 'int')\n    5 |         char *p = s * 3;\n      |",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 3,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vbd37fc566959.c:6:24: error: invalid operands to binary expression ('int *' and 'int *')\n    6 |         printf(\"%d\", p + q);\n  ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 4,
+  "status": "ran",
+  "out": "l\te",
+  "rc": 3,
+  "key": "l e",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.5",
+  "num": 6,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vb5400060a901.c:8:19: error: 'void *' and 'int *' are not pointers to compatible types\n    8 |         int n = p - ptr;\n      | ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 8,
+  "status": "ran",
+  "out": "1\n",
+  "rc": 0,
+  "key": "1",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.5",
+  "num": 10,
+  "status": "ran",
+  "out": "-3\n",
+  "rc": 0,
+  "key": "-3",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.5",
+  "num": 11,
+  "status": "ran",
+  "out": "e\te",
+  "rc": 3,
+  "key": "e e",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.5",
+  "num": 12,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vded750ce93f8.c:7:19: error: invalid operands to binary expression ('int *' and 'int')\n    7 |         ptr = ptr * 1;\n      |   ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 13,
+  "status": "ran",
+  "out": "h\te",
+  "rc": 3,
+  "key": "h e",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.5",
+  "num": 14,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vfa7e6fafe3bd.c:7:19: error: invalid operands to binary expression ('int *' and 'float')\n    7 |         ptr = ptr + n;\n      | ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 15,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vf39ecf3283c0.c:6:21: error: invalid operands to binary expression ('char *' and 'char *')\n    6 |         char *p = s + n;\n    ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.5",
+  "num": 16,
+  "status": "ran",
+  "out": "4\n",
+  "rc": 0,
+  "key": "4",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.6",
+  "num": 1,
+  "status": "ran",
+  "out": "",
+  "rc": 3221225477,
+  "key": "Crash/segmentation fault",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.6",
+  "num": 2,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v89b5c2286e17.c:4:27: error: expected ';' at end of declaration\n    4 |         char *str = \"This\" //Line 1\n      |             ",
+  "key": "Memory holding \u201dthis\u201d loses its reference at line 3"
+ },
+ {
+  "sec": "10.6",
+  "num": 3,
+  "status": "ran",
+  "out": "hello world\n",
+  "rc": 0,
+  "key": "hello world",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.6",
+  "num": 5,
+  "status": "ran",
+  "out": "",
+  "rc": 3221225501,
+  "key": "Undefined behaviour",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.6",
+  "num": 7,
+  "status": "ran",
+  "out": "",
+  "rc": 3221225477,
+  "key": "Segmentation fault",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.6",
+  "num": 8,
+  "status": "ran",
+  "out": "The sum of two numbers is: 5",
+  "rc": 0,
+  "key": "No Run time error, output is 5.",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.6",
+  "num": 9,
+  "status": "ran",
+  "out": "hello. world\n",
+  "rc": 0,
+  "key": "hello. world",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.6",
+  "num": 11,
+  "status": "ran",
+  "out": "8 12\n",
+  "rc": 0,
+  "key": "4 12",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.6",
+  "num": 13,
+  "status": "ran",
+  "out": "11 11\n",
+  "rc": 0,
+  "key": "11 11",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.6",
+  "num": 14,
+  "status": "ran",
+  "out": "h\n",
+  "rc": 0,
+  "key": "h",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.6",
+  "num": 15,
+  "status": "ran",
+  "out": "e\n",
+  "rc": 0,
+  "key": "e",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.6",
+  "num": 16,
+  "status": "ran",
+  "out": "hello",
+  "rc": 0,
+  "key": "hello",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.7",
+  "num": 1,
+  "status": "ran",
+  "out": "555\n",
+  "rc": 0,
+  "key": "5 5 5",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.7",
+  "num": 3,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vbaf92b9bea73.c:7:35: error: indirection requires pointer operand ('int' invalid)\n    7 |         printf(\"%d%d%d\\n\", k, *p, **p)",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.7",
+  "num": 5,
+  "status": "ran",
+  "out": "6\n",
+  "rc": 0,
+  "key": "6",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.7",
+  "num": 6,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vd0751f3738ee.c:5:17: error: invalid '-=' at end of declaration; did you mean '='?\n    5 |         int **c -= &&a;\n      |      ",
+  "key": "We don\u2019t have address of an address operator"
+ },
+ {
+  "sec": "10.7",
+  "num": 7,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v1afe667fc420.c:6:14: error: incompatible pointer types initializing 'int *' with an expression of type 'int **'; remove & [-Win",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.7",
+  "num": 8,
+  "status": "ran",
+  "out": "555\n",
+  "rc": 0,
+  "key": "5 5 5",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.7",
+  "num": 9,
+  "status": "ran",
+  "out": "000000E8ACDFF9DC 000000E8ACDFF9DC",
+  "rc": 0,
+  "key": "Same address is printed.",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.7",
+  "num": 10,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vbaf92b9bea73.c:7:35: error: indirection requires pointer operand ('int' invalid)\n    7 |         printf(\"%d%d%d\\n\", k, *p, **p)",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.7",
+  "num": 12,
+  "status": "ran",
+  "out": "6\n",
+  "rc": 0,
+  "key": "6",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.7",
+  "num": 13,
+  "status": "ran",
+  "out": "",
+  "rc": 0,
+  "key": "ptr1 points to b",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.7",
+  "num": 14,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v1afe667fc420.c:6:14: error: incompatible pointer types initializing 'int *' with an expression of type 'int **'; remove & [-Win",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.7",
+  "num": 15,
+  "status": "ran",
+  "out": "000000765F5FF7FC 000000765F5FF7FC",
+  "rc": 0,
+  "key": "Same address is printed.",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.8",
+  "num": 1,
+  "status": "ran",
+  "out": "123450",
+  "rc": 0,
+  "key": "1 2 3 4 5 0",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.8",
+  "num": 3,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v4cab9d6e9d2d.c:4:33: error: expected expression\n    4 |         int a[2][3] = {1, 2, 3, , 4, 5};\n      |                       ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.8",
+  "num": 5,
+  "status": "ran",
+  "out": "030000",
+  "rc": 0,
+  "key": "0 3 0 0 0 0",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.8",
+  "num": 6,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v1586d72539fb.c:7:6: error: conflicting types for 'foo'\n    7 | void foo(int *ary[])\n      |      ^\nC:\\Users\\USER\\Downloads\\prog",
+  "key": "2 2"
+ },
+ {
+  "sec": "10.8",
+  "num": 7,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v3976a5e08684.c:2:13: error: array has incomplete element type 'int[]'\n    2 | void f(int a[][])\n      |             ^\n1 error g",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.8",
+  "num": 8,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vd41f1abb759a.c:7:6: error: conflicting types for 'foo'\n    7 | void foo(int (*ary)[3])\n      |      ^\nC:\\Users\\USER\\Downloads\\p",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.8",
+  "num": 9,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\ve92811292b08.c:2:13: error: array has incomplete element type 'int[]'\n    2 | void f(int a[2][])\n      |             ^\n1 error ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.8",
+  "num": 10,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vd697f12c1310.c:4:13: error: use of undeclared identifier 'ary'\n    4 |         foo(ary);\n      |             ^~~\nC:\\Users\\USER\\",
+  "key": "Undefined behaviour"
+ },
+ {
+  "sec": "10.8",
+  "num": 12,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vd7a7aabba6db.c:5:19: error: array type 'int[4]' is not assignable\n    5 |         ary[0][0] = &j;\n      |         ~~~~~~~~~ ^\n1",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.8",
+  "num": 14,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v15c8b6426d87.c:5:13: error: expected expression\n    5 |         ary[][] = {{1, 2, 3}, {4, 5, 6}};\n      |             ^\nC:\\User",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.9",
+  "num": 2,
+  "status": "ran",
+  "out": "hello",
+  "rc": 0,
+  "key": "hello",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.9",
+  "num": 3,
+  "status": "ran",
+  "out": "p",
+  "rc": 0,
+  "key": "Output will be p",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.9",
+  "num": 4,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vd92e3ff3bb13.c:4:21: error: incompatible pointer types initializing 'char **' with an expression of type 'char[6]' [-Wincompati",
+  "key": "Undefined behaviour"
+ },
+ {
+  "sec": "10.9",
+  "num": 6,
+  "status": "ran",
+  "out": "0",
+  "rc": 0,
+  "key": "0",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.9",
+  "num": 7,
+  "status": "timeout",
+  "key": "Segmentation fault"
+ },
+ {
+  "sec": "10.9",
+  "num": 8,
+  "status": "ran",
+  "out": "0",
+  "rc": 0,
+  "key": "0",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.9",
+  "num": 9,
+  "status": "ran",
+  "out": "hey\nhello\nhow\n(null)\n(null)\n(null)\n(null)\n(null)\n(null)\n(null)\n",
+  "rc": 0,
+  "key": "hey hello how Segmentation fault",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.9",
+  "num": 10,
+  "status": "ran",
+  "out": "-270532996",
+  "rc": 0,
+  "key": "Some garbage value",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.9",
+  "num": 11,
+  "status": "ran",
+  "out": "80\n",
+  "rc": 0,
+  "key": "40",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.9",
+  "num": 13,
+  "status": "ran",
+  "out": "8\n",
+  "rc": 0,
+  "key": "4",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.9",
+  "num": 15,
+  "status": "ran",
+  "out": "hihellohow(null)(null)(null)(null)(null)(null)(null)",
+  "rc": 0,
+  "key": "hi hello how followed by 7 nulls",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.10",
+  "num": 2,
+  "status": "ran",
+  "out": "16",
+  "rc": 0,
+  "key": "8",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.10",
+  "num": 4,
+  "status": "ran",
+  "out": "12",
+  "rc": 0,
+  "key": "12",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.10",
+  "num": 5,
+  "status": "ran",
+  "out": "fello",
+  "rc": 0,
+  "key": "fello",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.10",
+  "num": 6,
+  "status": "ran",
+  "out": "ello",
+  "rc": 0,
+  "key": "ello",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.10",
+  "num": 7,
+  "status": "ran",
+  "out": "00000001013FFCB0\n00000001013FFCB0",
+  "rc": 0,
+  "key": "Same address is printed",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.10",
+  "num": 8,
+  "status": "ran",
+  "out": "hi",
+  "rc": 0,
+  "key": "hi",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.10",
+  "num": 9,
+  "status": "ran",
+  "out": "5",
+  "rc": 0,
+  "key": "5",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.10",
+  "num": 11,
+  "status": "ran",
+  "out": "hellop\u00fd\u00bf\u001c\u00b6",
+  "rc": 0,
+  "key": "Undefined behaviour",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.10",
+  "num": 13,
+  "status": "ran",
+  "out": "hello",
+  "rc": 0,
+  "key": "hello",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.11",
+  "num": 6,
+  "status": "ran",
+  "out": "1\n",
+  "rc": 0,
+  "key": "1",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.11",
+  "num": 8,
+  "status": "ran",
+  "out": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v2d7b13075b48.exe\n",
+  "rc": 0,
+  "key": "Executablefilename",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.11",
+  "num": 10,
+  "status": "ran",
+  "out": "(null)\n",
+  "rc": 0,
+  "key": "Segmentation fault/code crash",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.11",
+  "num": 12,
+  "status": "ran",
+  "out": "(null)\n",
+  "rc": 0,
+  "key": "Segmentation fault/code crash",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.11",
+  "num": 14,
+  "status": "ran",
+  "out": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v7d82220fc075.exe\n",
+  "rc": 0,
+  "key": "Executable file name",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.11",
+  "num": 16,
+  "status": "timeout",
+  "key": "Segmentation fault/code crash"
+ },
+ {
+  "sec": "10.12",
+  "num": 2,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v43995ac3666e.c:9:26: error: incompatible pointer types assigning to 'int *' from 'int (int, int, int)' [-Wincompatible-pointer-",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.12",
+  "num": 4,
+  "status": "ran",
+  "out": "The difference of three numbers is:-5",
+  "rc": 37,
+  "key": "The difference of three numbers is:-5",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.12",
+  "num": 8,
+  "status": "ran",
+  "out": "10\n",
+  "rc": 0,
+  "key": "10",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.12",
+  "num": 9,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v3a6ae668289f.c:8:15: error: illegal initializer (only variables can be initialized)\n    8 |         void *ptr() = first;\n      ",
+  "key": "Both (a) and (b)"
+ },
+ {
+  "sec": "10.12",
+  "num": 10,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v79f785b591e4.c:3:8: error: incompatible function pointer types initializing 'void (*)(void)' with an expression of type 'void (",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.12",
+  "num": 11,
+  "status": "ran",
+  "out": "The product of three numbers is:24",
+  "rc": 34,
+  "key": "The product of three numbers is:24",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.12",
+  "num": 12,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v05df9dd25335.c:3:8: error: incompatible function pointer types initializing 'void (*)(float)' with an expression of type 'void ",
+  "key": "Undefined behaviour"
+ },
+ {
+  "sec": "10.12",
+  "num": 13,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v0f91d1593361.c:9:26: error: non-object type 'int (int, int, int)' is not assignable\n    9 |         function_pointer = mul;\n   ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.12",
+  "num": 14,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vda4a1806a222.c:7:11: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'int (*)(int)' [-Wint",
+  "key": "10 Segmentation fault"
+ },
+ {
+  "sec": "10.12",
+  "num": 15,
+  "status": "ran",
+  "out": "11\n",
+  "rc": 0,
+  "key": "11",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.12",
+  "num": 16,
+  "status": "ran",
+  "out": "11\n",
+  "rc": 0,
+  "key": "11",
+  "match": true,
+  "any": [
+   "B"
+  ]
+ },
+ {
+  "sec": "10.13",
+  "num": 1,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v569a66dbd51f.c:10:9: error: use of undeclared identifier 'no'\n   10 |         no = 8;\n      |         ^~\nC:\\Users\\USER\\Download",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 3,
+  "status": "ran",
+  "out": "hello",
+  "rc": 0,
+  "key": "hello",
+  "match": true,
+  "any": [
+   "C"
+  ]
+ },
+ {
+  "sec": "10.13",
+  "num": 5,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\ve2b17f6b2607.c:4:15: error: expected ';' at end of declaration list\n    4 |         int no = 5;\n      |               ^\n      |",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 7,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\vfce1c2a34787.c:9:9: error: must use 'struct' tag to refer to type 'student'\n    9 |         student s;\n      |         ^\n      ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 9,
+  "status": "ran",
+  "out": "",
+  "rc": 0,
+  "key": "Junk",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.13",
+  "num": 11,
+  "status": "ran",
+  "out": "",
+  "rc": 0,
+  "key": "Nothing",
+  "match": false,
+  "any": []
+ },
+ {
+  "sec": "10.13",
+  "num": 12,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v6cb6c5bc222c.c:6:2: error: expected ';' after struct\n    6 | }\n      |  ^\n      |  ;\n1 error generated.\n",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 13,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\v305de34e53ea.c:4:19: error: function cannot return array type 'int *[2]'\n    4 |         int *((*x)())[2];\n      |             ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 14,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\ve2b17f6b2607.c:4:15: error: expected ';' at end of declaration list\n    4 |         int no = 5;\n      |               ^\n      |",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 15,
+  "status": "ran",
+  "out": "1 2.000000\n",
+  "rc": 0,
+  "key": "1 2.000000",
+  "match": true,
+  "any": [
+   "A"
+  ]
+ },
+ {
+  "sec": "10.13",
+  "num": 16,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\va24aa2a3e448.c:9:9: error: must use 'struct' tag to refer to type 'student'\n    9 |         student s;\n      |         ^\n      ",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 18,
+  "status": "ran",
+  "out": "8",
+  "rc": 0,
+  "key": "8",
+  "match": true,
+  "any": [
+   "D"
+  ]
+ },
+ {
+  "sec": "10.13",
+  "num": 19,
+  "status": "compile_error",
+  "detail": "C:\\Users\\USER\\Downloads\\programming roadmap\\CLAUDE CODE\\c-simulator\\tmp\\va4bbee99ef2a.c:7:11: error: expected identifier or '('\n    7 |         x = f;\n      |           ^\nC:\\Users\\USER\\Downloads\\progr",
+  "key": "Compile time error"
+ },
+ {
+  "sec": "10.13",
+  "num": 21,
+  "status": "ran",
+  "out": "",
+  "rc": 0,
+  "key": "Nothing Structures \u2022 Pointers to structures \u2022 Arrays of structures \u2022 Unions \u2022 typedef and enum",
+  "match": false,
+  "any": []
+ }
+]

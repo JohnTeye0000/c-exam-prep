@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "G001",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "easy",
+  "stem": "What does this code print?",
+  "code": "printf(\"A\\tB\\nC\");",
+  "explain": "\\t outputs a tab between A and B, and \\n moves the cursor to the next line before C.",
+  "type": "mcq",
+  "opts": [
+   "AB\nC",
+   "A\\tB\\nC",
+   "A\tB\nC"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "The \\t really does insert a tab between A and B (it is not nothing).",
+   "B": "The compiler converts the escape sequences; the backslashes are not printed."
+  }
+ },
+ {
+  "id": "G002",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "medium",
+  "stem": "What does this code print?",
+  "code": "printf(\"C:\\\\labs\\\\week1\");",
+  "explain": "To print a backslash you must write \\\\ in a C string. Each pair produces one backslash.",
+  "type": "mcq",
+  "opts": [
+   "C:\\\\labs\\\\week1",
+   "C:\\labs\\week1",
+   "C:labsweek1"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "In the source each \\\\ is ONE backslash in the output, so the doubled backslashes are not printed twice.",
+   "C": "Writing \\\\ prints a single backslash, so the backslashes are kept."
+  }
+ },
+ {
+  "id": "G003",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "medium",
+  "stem": "A program builds without errors but the linker reports: undefined reference to `main'. The source file contains a function written as Main(void). What is the cause?",
+  "code": "",
+  "explain": "\"Main\" compiles as an ordinary function. The linker, however, looks for the symbol main and cannot find it. This is Lab 1 Task 3.",
+  "type": "mcq",
+  "opts": [
+   "C is case-sensitive: the entry point must be spelled main in lowercase.",
+   "stdio.h was not included",
+   "A semicolon is missing after Main",
+   "The compiler does not support functions that return int"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "A missing header causes warnings or errors for printf, not an undefined reference to main.",
+   "C": "A missing semicolon would be a COMPILER error, not a linker error.",
+   "D": "int is a perfectly valid return type for main. The problem is the spelling of the name."
+  }
+ },
+ {
+  "id": "G004",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "medium",
+  "stem": "Which stage of building a C program reports \"undefined reference\"?",
+  "code": "",
+  "explain": "Stages: preprocess, compile, assemble, link. Missing function definitions are discovered when the linker combines the object files.",
+  "type": "mcq",
+  "opts": [
+   "The linker",
+   "The preprocessor",
+   "The compiler (syntax check)",
+   "The program at run time"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "The preprocessor only handles # directives such as #include and #define.",
+   "C": "The compiler reports syntax and type errors. A function that is declared but never defined only fails when the pieces are joined.",
+   "D": "The program is never produced, so it cannot run."
+  }
+ },
+ {
+  "id": "G005",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "easy",
+  "stem": "Which printf call prints the text  Power = 5%  (including the percent sign)?",
+  "code": "",
+  "explain": "In a printf format string, %% prints one percent sign.",
+  "type": "mcq",
+  "opts": [
+   "printf(\"Power = 5%d\");",
+   "printf(\"Power = 5\\%\");",
+   "printf(\"Power = 5%%\");",
+   "printf(\"Power = 5%\");"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "%d expects an int argument and prints a number instead of a percent sign.",
+   "B": "Backslash is the escape for string characters, not for %. Percent is escaped by doubling it.",
+   "D": "A single % starts a format specifier. A lone % at the end is invalid."
+  }
+ },
+ {
+  "id": "G006",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "printf(\"%d %d\\n\", 7 / 2, 7 % 2);",
+  "explain": "Integer division discards the fraction (7 / 2 = 3) and % gives the remainder (7 % 2 = 1).",
+  "type": "mcq",
+  "opts": [
+   "4 1",
+   "3 3",
+   "3.5 1",
+   "3 1"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "Integer division truncates toward zero; it does not round up.",
+   "B": "7 % 2 is the remainder, which is 1.",
+   "C": "Both operands are int, so 7 / 2 is integer division and gives 3, not 3.5."
+  }
+ },
+ {
+  "id": "G007",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "double v = 3.3;\nprintf(\"%.1f|%5.2f|%-6.1f|\\n\", v, v, v);",
+  "explain": "%5.2f gives width 5 with 2 decimals, right-aligned (\" 3.30\"). The minus flag in %-6.1f left-aligns inside width 6 (\"3.3   \").",
+  "type": "mcq",
+  "opts": [
+   "3.3|3.3|3.3|",
+   "3.3| 3.30|3.3   |",
+   "3.3|3.30|3.3|"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "%5.2f prints two decimals (3.30) and pads to width 5.",
+   "C": "Width fields pad the output: %5.2f is padded to 5 characters and %-6.1f to 6 characters."
+  }
+ },
+ {
+  "id": "G008",
+  "source": "Generated",
+  "topic": "Getting Started & printf",
+  "difficulty": "hard",
+  "stem": "In Lab 1 the code printf(\"Supply: %d V\\n\", 3.3); builds but prints a wrong value. Why is this dangerous?",
+  "code": "",
+  "explain": "printf trusts the format string. Mismatched specifiers cause undefined behaviour. Always build with warnings on and read them.",
+  "type": "mcq",
+  "opts": [
+   "The format specifier (%d) does not match the argument type (double), so printf reads the data incorrectly; the compiler may only warn.",
+   "printf cannot print numbers with a decimal point",
+   "3.3 is converted to the integer 3 automatically",
+   "The program will not compile"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "It can, using %f or %.1f.",
+   "C": "printf does not convert arguments to match the specifier; the bits of the double are misread.",
+   "D": "GCC compiles it and only warns with -Wall, which is why you should read warnings."
+  }
+ },
+ {
+  "id": "G009",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a = 9, b = 5;\nprintf(\"%d\\n\", a / b);",
+  "explain": "This is \"why 9 / 5 equals 1 in C\" from Lecture 2: integer division discards the fraction.",
+  "type": "mcq",
+  "opts": [
+   "1",
+   "2",
+   "4",
+   "1.8"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "Integer division truncates (9/5 = 1.8 becomes 1), it does not round.",
+   "C": "4 is the remainder (a % b).",
+   "D": "Both operands are int, so the result is an int."
+  }
+ },
+ {
+  "id": "G010",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "double f = 9 / 5 * 100 + 32;\nprintf(\"%.1f\\n\", f);",
+  "explain": "9 / 5 is evaluated first and both operands are int, so it is 1. Then 1 * 100 + 32 is 132. The assignment to double happens too late to save the fraction.",
+  "type": "mcq",
+  "opts": [
+   "132.0",
+   "180.0",
+   "212.0"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "Multiplication and division are left to right; 9 / 5 happens first.",
+   "C": "That is what the formula would give with real division, but 9 / 5 is integer division = 1."
+  }
+ },
+ {
+  "id": "G011",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "double r = 9.0 / 5;\nint n = 9 / 5;\nprintf(\"%.2f %d\\n\", r, n);",
+  "explain": "Mixing a double with an int promotes the int, giving real division. When both are int the fraction is lost.",
+  "type": "mcq",
+  "opts": [
+   "1.00 1",
+   "1.80 1",
+   "1.80 1.8",
+   "1.80 2"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "One operand is the double 9.0, so the division is done in floating point and r is 1.80.",
+   "C": "n is an int, so it holds 1 and %d prints 1.",
+   "D": "Integer division truncates; it does not round to 2."
+  }
+ },
+ {
+  "id": "G012",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "uint8_t x = 250;\nx = x + 10;\nprintf(\"%u\\n\", (unsigned)x);",
+  "explain": "An unsigned 8-bit value wraps modulo 256: 260 - 256 = 4.",
+  "type": "mcq",
+  "opts": [
+   "10",
+   "260",
+   "4",
+   "255"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "250 + 10 = 260, and 260 mod 256 = 4, not 10.",
+   "B": "uint8_t holds 0 to 255. 260 does not fit, so it wraps around.",
+   "D": "Unsigned types wrap around; they do not saturate at the maximum."
+  }
+ },
+ {
+  "id": "G013",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int8_t a = 127;\na++;\nprintf(\"%d\\n\", a);",
+  "explain": "Strictly, converting 128 back into int8_t is implementation-defined in C, but on every normal compiler it wraps to -128 (two's complement).",
+  "type": "mcq",
+  "opts": [
+   "0",
+   "-128",
+   "128",
+   "127"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "Wrap-around from 127 goes to the most negative value, not to 0.",
+   "C": "int8_t only holds -128 to 127.",
+   "D": "The increment does take place, the value wraps."
+  }
+ },
+ {
+  "id": "G014",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "uint16_t count = 2048;\nuint32_t mv = (uint32_t)count * 3300u / 4095u;\nprintf(\"%lu\\n\", (unsigned long)mv);",
+  "explain": "Multiply first, then divide, using a 32-bit type so 2048 * 3300 = 6 758 400 does not overflow a 16-bit variable. Integer division truncates the result.",
+  "type": "mcq",
+  "opts": [
+   "1651",
+   "0",
+   "1650",
+   "2048"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "The exact value is 1650.4; integer division truncates, it does not round.",
+   "B": "That happens when the fraction is lost first, e.g. count / 4095 * 3300. Here the multiplication comes first.",
+   "D": "This ignores the scaling by 3300/4095 entirely."
+  }
+ },
+ {
+  "id": "G015",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int x = 7;\nprintf(\"%d %d %d\\n\", x / 2, (double)x / 2 > 3, (int)(x / 2.0));",
+  "explain": "x / 2 = 3 (both int). (double)x / 2 = 3.5, which is > 3, so the comparison gives 1. (int)(3.5) truncates to 3.",
+  "type": "mcq",
+  "opts": [
+   "3 1 3",
+   "3 0 4",
+   "3 3.5 3",
+   "3.5 1 3"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "3.5 > 3 is true (1); (int)3.5 truncates to 3, not 4.",
+   "C": "A comparison produces 0 or 1 in C, not 3.5.",
+   "D": "x / 2 is integer division = 3. Only (double)x / 2 is a real division."
+  }
+ },
+ {
+  "id": "G016",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "easy",
+  "stem": "True or false: the C expression 5 / 2 evaluates to 2.5.",
+  "code": "",
+  "explain": "False. Both operands are int, so the result is the int 2. Write 5.0 / 2 to get 2.5.",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "B"
+ },
+ {
+  "id": "G017",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "True or false: in C, int x = 3.9; stores 4 in x because the value is rounded.",
+  "code": "",
+  "explain": "False. Converting a double to an int truncates toward zero, so x becomes 3.",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "B"
+ },
+ {
+  "id": "G018",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "printf(\"%zu %zu %zu\\n\", sizeof(char), sizeof(int32_t), sizeof(double));",
+  "explain": "sizeof gives bytes: char is 1, int32_t is 4 (32 bits), double is 8.",
+  "type": "mcq",
+  "opts": [
+   "8 32 64",
+   "1 4 4",
+   "1 2 4",
+   "1 4 8"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "sizeof returns bytes, not bits.",
+   "B": "double is 8 bytes (64-bit IEEE 754).",
+   "C": "int32_t is exactly 32 bits = 4 bytes, and double is 8 bytes."
+  }
+ },
+ {
+  "id": "G019",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "double d = 0.1 + 0.2;\nprintf(\"%d\\n\", d == 0.3);",
+  "explain": "Never compare doubles with ==. 0.1 + 0.2 is 0.30000000000000004, which is not equal to 0.3, so the comparison gives 0.",
+  "type": "mcq",
+  "opts": [
+   "true",
+   "0.3",
+   "1",
+   "0"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "C has no \"true\" output from %d; it prints 0 or 1.",
+   "B": "The comparison yields only 0 or 1.",
+   "C": "Floating-point cannot store 0.1 or 0.2 exactly; the sum is not exactly equal to 0.3."
+  }
+ },
+ {
+  "id": "G020",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "printf(\"%d\\n\", 2 + 3 * 4);",
+  "explain": "* binds tighter than +: 3 * 4 = 12, then 2 + 12 = 14.",
+  "type": "mcq",
+  "opts": [
+   "14",
+   "20",
+   "9",
+   "24"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "Multiplication has higher precedence than addition.",
+   "C": "That adds all three numbers (2 + 3 + 4) and ignores the operators.",
+   "D": "2 + 3 * 4 is not 2 * 3 * 4."
+  }
+ },
+ {
+  "id": "G021",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a = -7, b = 2;\nprintf(\"%d %d\\n\", a / b, a % b);",
+  "explain": "C99 guarantees truncation toward zero, and (a / b) * b + a % b == a. So -7 / 2 = -3 and -7 % 2 = -1.",
+  "type": "mcq",
+  "opts": [
+   "-3 -1",
+   "-4 1",
+   "-3 1",
+   "-3.5 -1"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "Since C99 division truncates toward zero: -7 / 2 = -3, not -4.",
+   "C": "The remainder takes the sign of the dividend: -7 % 2 = -1.",
+   "D": "Both are int operations, so there are no fractions."
+  }
+ },
+ {
+  "id": "G022",
+  "source": "Generated",
+  "topic": "Types & Arithmetic",
+  "difficulty": "medium",
+  "stem": "You need the number of mV for an ADC count using integer arithmetic only (counts up to 4095, VREF = 3300 mV). Which expression is correct and does not overflow a 16-bit int?",
+  "code": "",
+  "explain": "Multiply before dividing, and widen to 32 bits first. This is Lab 2 Task 2.",
+  "type": "mcq",
+  "opts": [
+   "count / 4095 * 3300",
+   "count * (3300 / 4095)",
+   "count * 3300 / 4095  (with count and 3300 both 16-bit)",
+   "(uint32_t)count * 3300u / 4095u"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "count / 4095 is 0 for every count below 4095, so the result is almost always 0.",
+   "B": "3300 / 4095 is 0 in integer arithmetic, so the whole result is 0.",
+   "C": "count * 3300 can reach 13 513 500, far beyond a 16-bit range, so it overflows."
+  }
+ },
+ {
+  "id": "G023",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int x = 5;\nif (x > 3)\n    printf(\"A\");\nelse if (x > 1)\n    printf(\"B\");\nprintf(\"C\");",
+  "explain": "The if/else chain runs only the first true branch (A). printf(\"C\") is a separate statement and always runs.",
+  "type": "mcq",
+  "opts": [
+   "ABC",
+   "A",
+   "AC",
+   "AB"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "The else-if branch is skipped when the first test is true.",
+   "B": "printf(\"C\") is outside the if/else, so it always runs.",
+   "D": "B belongs to the else-if, which is skipped when the first condition is true."
+  }
+ },
+ {
+  "id": "G024",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int x = 2;\nif (x == 2)\n    printf(\"two \");\n    printf(\"check \");\nif (x = 3)\n    printf(\"three\");",
+  "explain": "Without braces only the first statement belongs to the if. And if (x = 3) assigns 3 to x, which is non-zero and therefore true.",
+  "type": "mcq",
+  "opts": [
+   "two check",
+   "two check three",
+   "two three",
+   "check three"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "x = 3 is an ASSIGNMENT whose value is 3 (true), so \"three\" is printed.",
+   "C": "The second printf is not part of the first if (no braces), and it always runs.",
+   "D": "x == 2 is true, so \"two \" IS printed."
+  }
+ },
+ {
+  "id": "G025",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int n = 3;\nswitch (n) {\ncase 1: printf(\"one \");\ncase 3: printf(\"three \");\ncase 4: printf(\"four \");\n    break;\ncase 5: printf(\"five \");\n}",
+  "explain": "The switch jumps to case 3 and keeps running until a break: \"three \" then \"four \", then break.",
+  "type": "mcq",
+  "opts": [
+   "three",
+   "three four five",
+   "three four",
+   "one three four"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "Without break, execution falls through into the next case.",
+   "B": "The break after case 4 stops the fall-through, so five is not reached.",
+   "D": "Matching starts at case 3, not at the first case."
+  }
+ },
+ {
+  "id": "G026",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a = 0, b = 5;\nif (a != 0 && b / a > 1)\n    printf(\"yes\");\nelse\n    printf(\"no\");",
+  "explain": "Short-circuit evaluation: because a != 0 is false, b / a is never evaluated, so no division by zero happens.",
+  "type": "mcq",
+  "opts": [
+   "no",
+   "yes",
+   "A crash from dividing by zero",
+   "yesno"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "a != 0 is false, so the && result is false.",
+   "C": "&& short-circuits: when the left side is false the right side is never evaluated.",
+   "D": "Only one branch of an if/else runs."
+  }
+ },
+ {
+  "id": "G027",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int i = 5;\nint a = i++;\nint b = ++i;\nprintf(\"%d %d %d\\n\", a, b, i);",
+  "explain": "i++ yields the old value (a = 5, i becomes 6). ++i increments first (i becomes 7, b = 7).",
+  "type": "mcq",
+  "opts": [
+   "5 7 7",
+   "6 7 7",
+   "5 7 6",
+   "5 6 7"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "a = i++ stores the OLD value (5) before incrementing.",
+   "C": "After both statements i has been incremented twice (5 -> 6 -> 7).",
+   "D": "++i increments first, so b is 7, not 6."
+  }
+ },
+ {
+  "id": "G028",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int r = (7 > 3) + (2 == 2) + (5 < 1);\nprintf(\"%d\\n\", r);",
+  "explain": "Relational operators produce 1 (true) or 0 (false). 1 + 1 + 0 = 2.",
+  "type": "mcq",
+  "opts": [
+   "2",
+   "3",
+   "true",
+   "1"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "5 < 1 is false, which is 0.",
+   "C": "Comparisons evaluate to the int 1 or 0 in C.",
+   "D": "Two comparisons are true, each giving 1."
+  }
+ },
+ {
+  "id": "G029",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "printf(\"0x%02X\\n\", 0x0F & 0x3C);",
+  "explain": "0x0F = 00001111 and 0x3C = 00111100. Bits set in both: 00001100 = 0x0C.",
+  "type": "mcq",
+  "opts": [
+   "0x33",
+   "0x0C",
+   "0x3F",
+   "0x0F"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "That is the XOR (bits that differ), not the AND.",
+   "C": "That is the OR of the two values; & keeps only bits set in BOTH.",
+   "D": "Only the bits common to 0x0F and 0x3C survive."
+  }
+ },
+ {
+  "id": "G030",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "printf(\"0x%02X\\n\", 0x0F | 0x30);",
+  "explain": "OR combines bits: 00001111 | 00110000 = 00111111 = 0x3F.",
+  "type": "mcq",
+  "opts": [
+   "0x30",
+   "0x3F",
+   "0x00",
+   "0x3E"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "OR keeps the bits of BOTH operands, not only the second one.",
+   "C": "OR sets a bit if it is set in either value.",
+   "D": "0x0F has all four low bits set, so bit 0 of the result is set."
+  }
+ },
+ {
+  "id": "G031",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "uint8_t port = 0x81;\nport ^= 0x01;\nprintf(\"0x%02X\\n\", (unsigned)port);",
+  "explain": "^= toggles bits: 10000001 ^ 00000001 = 10000000 = 0x80.",
+  "type": "mcq",
+  "opts": [
+   "0x01",
+   "0x81",
+   "0x82",
+   "0x80"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "XOR with 0x01 flips only bit 0; bit 7 stays as it was.",
+   "B": "XOR flips the selected bit; it does not leave the value unchanged unless the mask is 0.",
+   "C": "XOR does not add; it flips the bit."
+  }
+ },
+ {
+  "id": "G032",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "uint8_t port = 0xFF;\nport &= ~(1u << 3);\nprintf(\"0x%02X\\n\", (unsigned)port);",
+  "explain": "To CLEAR a bit: AND with the inverted mask. ~(1<<3) = ...11110111, so 0xFF becomes 0xF7.",
+  "type": "mcq",
+  "opts": [
+   "0x00",
+   "0xF7",
+   "0x08",
+   "0x7F"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "Only bit 3 is cleared. The other bits stay.",
+   "C": "~(1<<3) has every bit set EXCEPT bit 3, so AND keeps everything else.",
+   "D": "That would clear bit 7; the mask here is bit 3."
+  }
+ },
+ {
+  "id": "G033",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "printf(\"%d %d %d\\n\", 1 << 4, 0x80 >> 7, 0xB7 >> 4);",
+  "explain": "1 << 4 = 16. 0x80 >> 7 = 1. 0xB7 >> 4 = 0x0B = 11.",
+  "type": "mcq",
+  "opts": [
+   "16 1 11",
+   "4 7 11",
+   "8 1 11",
+   "16 1 12"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "x << n multiplies by 2 to the power n: 1 << 4 is 16.",
+   "C": "1 << 4 is 16 (bit 4 set), not 8.",
+   "D": "0xB7 >> 4 leaves the upper nibble: 0xB = 11."
+  }
+ },
+ {
+  "id": "G034",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "uint8_t status = 0xB7;\nunsigned gain = (status >> 4) & 3u;\nunsigned err = (status >> 1) & 1u;\nprintf(\"%u %u\\n\", gain, err);",
+  "explain": "0xB7 = 1011 0111. Bits 5..4 are 11 = 3 (the mask 3u keeps two bits). Bit 1 is 1.",
+  "type": "mcq",
+  "opts": [
+   "3 1",
+   "11 1",
+   "3 0",
+   "2 0"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "(status >> 4) leaves 0xB = 1011; the mask 3u keeps only the two low bits.",
+   "C": "0xB7 = 10110111. Bit 1 is 1, so err = 1.",
+   "D": "Gain bits 5..4 are \"11\" = 3. Err (bit 1) is 1."
+  }
+ },
+ {
+  "id": "G035",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int16_t raw = (int16_t)((0xFE << 8) | 0x0C);\nprintf(\"%d\\n\", raw);",
+  "explain": "0xFE0C as a signed 16-bit two's-complement number is 65036 - 65536 = -500. (Challenge in Lab 3: raw / 10.0 = -50.0 degC.)",
+  "type": "mcq",
+  "opts": [
+   "65036",
+   "-500",
+   "254",
+   "-50"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "The 16-bit pattern 0xFE0C is stored in a SIGNED int16_t, so bit 15 makes it negative.",
+   "C": "0xFE << 8 is not 254; the bytes are joined side by side.",
+   "D": "raw / 10.0 would give -50.0 degC but this code prints the raw integer."
+  }
+ },
+ {
+  "id": "G036",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "Which statement turns OFF the fan on bit 7 of a port register and leaves all other bits unchanged?",
+  "code": "",
+  "explain": "Set: |= mask. Clear: &= ~mask. Toggle: ^= mask. Test: (port & mask).",
+  "type": "mcq",
+  "opts": [
+   "port &= ~(1u << 7);",
+   "port &= (1u << 7);",
+   "port |= (1u << 7);",
+   "port ^= (1u << 7);"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "This clears every bit EXCEPT bit 7.",
+   "C": "OR with the mask SETS the bit (turns it on).",
+   "D": "XOR toggles: it would turn the fan ON if it was off."
+  }
+ },
+ {
+  "id": "G037",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "True or false: the condition if (x = 5) compares x with 5.",
+  "code": "",
+  "explain": "False. = assigns. The comparison operator is ==. The condition if (x = 5) assigns 5 to x and is always true.",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "B"
+ },
+ {
+  "id": "G038",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "True or false: in a switch statement, if you omit break at the end of a case, execution continues into the next case.",
+  "code": "",
+  "explain": "True. This is called fall-through.",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "A"
+ },
+ {
+  "id": "G039",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "hard",
+  "stem": "Which expression is true only when bit 2 of the byte status is SET?",
+  "code": "",
+  "explain": "To TEST a bit, AND with a mask and compare with zero. & is bitwise; && is logical.",
+  "type": "mcq",
+  "opts": [
+   "status ^ (1u << 2)",
+   "status && (1u << 2)",
+   "status | (1u << 2)",
+   "(status & (1u << 2)) != 0"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "XOR with the mask toggles; the result is non-zero in almost every case.",
+   "B": "Logical AND tests the whole value, not bit 2.",
+   "C": "This is a bit SET operation; it is non-zero whenever any bit is set at all."
+  }
+ },
+ {
+  "id": "G040",
+  "source": "Generated",
+  "topic": "Decisions & Bitwise",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int v = 12;\nprintf(\"%s\\n\", (v > 10) ? \"high\" : \"low\");",
+  "explain": "cond ? a : b yields a when cond is true and b otherwise.",
+  "type": "mcq",
+  "opts": [
+   "1",
+   "low",
+   "high",
+   "high low"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "The ?: operator yields one of the two strings, not the condition result.",
+   "B": "v > 10 is true, so the first alternative is chosen.",
+   "D": "The conditional operator evaluates only one branch."
+  }
+ },
+ {
+  "id": "G041",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "for (int i = 0; i < 4; i++)\n    printf(\"%d \", i);",
+  "explain": "Start at 0, test i < 4 before every pass. The body runs for 0, 1, 2 and 3.",
+  "type": "mcq",
+  "opts": [
+   "0 1 2 3 4",
+   "1 2 3 4",
+   "0 1 2 3",
+   "0 1 2"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "The test is i < 4, so 4 itself is never printed.",
+   "B": "The loop starts at i = 0.",
+   "D": "The body runs 4 times (i = 0, 1, 2, 3)."
+  }
+ },
+ {
+  "id": "G042",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "easy",
+  "stem": "How many times does the body of this loop run? (Inside main(), with <stdio.h> and <stdint.h> included.)\nfor (int i = 1; i <= 8; i++) { ... }",
+  "code": "for (int i = 1; i <= 8; i++) { }",
+  "explain": "i takes 1, 2, ..., 8: that is 8 passes. (With <= and a start of 0 you would get 9.)",
+  "type": "num",
+  "answer": "8"
+ },
+ {
+  "id": "G043",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int count = 0;\nfor (int i = 0; i < 3; i++);\n{\n    count++;\n}\nprintf(\"%d\\n\", count);",
+  "explain": "The stray semicolon ends the for statement with an empty body. The braces then run once. This is the \"stray semicolon\" bug in Lab 4.",
+  "type": "mcq",
+  "opts": [
+   "0",
+   "1",
+   "3",
+   "4"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "The braced block is an ordinary block that runs once after the loop.",
+   "C": "The semicolon after the for header is an EMPTY body, so the braces are not the loop body.",
+   "D": "count is only incremented once, in the block after the loop."
+  }
+ },
+ {
+  "id": "G044",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int total = 0;\nfor (int i = 1; i <= 4; i++) {\n    if (i == 3)\n        continue;\n    total += i;\n}\nprintf(\"%d\\n\", total);",
+  "explain": "continue skips i = 3. The sum is 1 + 2 + 4 = 7.",
+  "type": "mcq",
+  "opts": [
+   "7",
+   "6",
+   "3",
+   "10"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "Only i = 3 is skipped: 1 + 2 + 4.",
+   "C": "break would stop the loop; continue only skips one pass.",
+   "D": "continue skips the rest of that pass, so 3 is not added."
+  }
+ },
+ {
+  "id": "G045",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int total = 0;\nfor (int i = 1; i <= 4; i++) {\n    if (i == 3)\n        break;\n    total += i;\n}\nprintf(\"%d\\n\", total);",
+  "explain": "break ends the loop at i = 3 before adding. Only 1 + 2 = 3 was added.",
+  "type": "mcq",
+  "opts": [
+   "10",
+   "3",
+   "6",
+   "7"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "The loop stops at i = 3.",
+   "C": "i = 3 is not added either, because break happens before total += i.",
+   "D": "break leaves the loop completely, so i = 4 is never added."
+  }
+ },
+ {
+  "id": "G046",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int n = 0;\ndo {\n    printf(\"%d \", n);\n    n++;\n} while (n < 0);",
+  "explain": "The test of a do-while comes AFTER the body, so the body runs once even though the condition is false from the start.",
+  "type": "mcq",
+  "opts": [
+   "0 1",
+   "(nothing)",
+   "1",
+   "0"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "n < 0 is false after the first pass, so the loop stops.",
+   "B": "A do-while always runs its body at least once.",
+   "C": "The first value printed is n = 0."
+  }
+ },
+ {
+  "id": "G047",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "for (int i = 1; i <= 3; i++) {\n    for (int j = 1; j <= i; j++)\n        printf(\"*\");\n    printf(\"\\n\");\n}",
+  "explain": "Row i prints i stars. This is the nested-loop triangle pattern.",
+  "type": "mcq",
+  "opts": [
+   "***\n***\n***",
+   "***\n**\n*",
+   "*\n**\n***\n****",
+   "*\n**\n***"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "The inner loop runs i times, not always 3.",
+   "B": "The rows get LONGER because the inner limit is i, which increases.",
+   "C": "i only reaches 3, so there are three rows."
+  }
+ },
+ {
+  "id": "G048",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int sum = 0;\nint i = 10;\nwhile (i > 0) {\n    sum += i;\n    i -= 3;\n}\nprintf(\"%d %d\\n\", sum, i);",
+  "explain": "Pass values of i: 10, 7, 4, 1. Sum = 22. Then i = -2 stops the loop.",
+  "type": "mcq",
+  "opts": [
+   "22 1",
+   "21 -2",
+   "22 -2",
+   "30 0"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "i is decremented once more after the last pass (1 - 3 = -2).",
+   "B": "Do not forget i = 1 is also added (1 > 0).",
+   "D": "i decreases by 3 each time and does not reach exactly 0."
+  }
+ },
+ {
+  "id": "G049",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "double t;\nint n = 0;\nfor (t = 0.0; t < 1.0; t += 0.25)\n    n++;\nprintf(\"%d\\n\", n);",
+  "explain": "Because 0.25 is a power of two it is stored exactly, so the loop runs for 0, 0.25, 0.5, 0.75 = 4 passes. With 0.1 the same idea can go wrong; never test floats with != in a loop.",
+  "type": "mcq",
+  "opts": [
+   "4",
+   "5",
+   "0",
+   "3"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "0.25 is exactly representable in binary, so the loop stops cleanly at t = 1.0.",
+   "C": "The test t < 1.0 is true at the start.",
+   "D": "t takes 0, 0.25, 0.5, 0.75: four values below 1.0."
+  }
+ },
+ {
+  "id": "G050",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "Which loop prints the countdown  3 2 1 launch  ?",
+  "code": "",
+  "explain": "Count down by decrementing and test with >= 1 so that the 1 is included.",
+  "type": "mcq",
+  "opts": [
+   "for (int i = 3; i >= 1; i++) printf(\"%d \", i); printf(\"launch\");",
+   "for (int i = 0; i < 3; i++) printf(\"%d \", i); printf(\"launch\");",
+   "for (int i = 3; i >= 1; i--) printf(\"%d \", i); printf(\"launch\");",
+   "for (int i = 3; i > 1; i--) printf(\"%d \", i); printf(\"launch\");"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "i++ counts up, so the loop does not end.",
+   "B": "This counts up from 0 and prints 0 1 2.",
+   "D": "The test i > 1 stops before printing 1 (an off-by-one error)."
+  }
+ },
+ {
+  "id": "G051",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "medium",
+  "stem": "What number does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int x = 1;\nfor (int n = 0; n < 5; n++)\n    x = x * 2;\nprintf(\"%d\\n\", x);",
+  "explain": "x doubles five times: 1 -> 2 -> 4 -> 8 -> 16 -> 32.",
+  "type": "num",
+  "answer": "32"
+ },
+ {
+  "id": "G052",
+  "source": "Generated",
+  "topic": "Loops",
+  "difficulty": "hard",
+  "stem": "What number does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int y = 0;\nfor (int i = 1; i <= 10; i++) {\n    if (i % 2 == 0) continue;\n    if (i > 7) break;\n    y += i;\n}\nprintf(\"%d\\n\", y);",
+  "explain": "Only odd i are added (even ones continue). The loop breaks at i = 9. y = 1 + 3 + 5 + 7 = 16.",
+  "type": "num",
+  "answer": "16"
+ },
+ {
+  "id": "G053",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a[5] = {7, 8, 9};\nprintf(\"%d %d %d\\n\", a[2], a[3], a[4]);",
+  "explain": "Missing initialisers become 0. a[2] is 9, a[3] and a[4] are 0.",
+  "type": "mcq",
+  "opts": [
+   "9 garbage garbage",
+   "9 0 0",
+   "8 9 0",
+   "7 8 9"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "Elements without an initialiser in a partial initialiser list are set to 0, not left as garbage.",
+   "C": "a[2] is the THIRD element (indices start at 0).",
+   "D": "a[0], a[1], a[2] hold 7, 8, 9."
+  }
+ },
+ {
+  "id": "G054",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "stem": "What number does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "double t[] = {0.1, 0.2, 0.5, 0.9};\nprintf(\"%d\\n\", (int)(sizeof(t) / sizeof(t[0])));",
+  "explain": "sizeof(t) is the total bytes (4 doubles = 32). Dividing by sizeof(t[0]) (8) gives the number of elements: 4.",
+  "type": "num",
+  "answer": "4"
+ },
+ {
+  "id": "G055",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "stem": "True or false: for the declaration int v[5]; the valid indices are 1 to 5.",
+  "code": "",
+  "explain": "False. C arrays are indexed from 0, so the valid indices are 0 to 4. v[5] is out of bounds.",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "B"
+ },
+ {
+  "id": "G056",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "stem": "What happens when a C program reads resistors[5] from an array declared int resistors[5]?",
+  "code": "",
+  "explain": "This was the \"last year's trial question\" slide in Lecture 5: use i < N, not i <= N.",
+  "type": "mcq",
+  "opts": [
+   "It returns 0 safely",
+   "It is undefined behaviour: C does not check bounds, so it reads whatever lies after the array.",
+   "The array grows to hold a sixth element",
+   "The compiler always stops with an error"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "The value is unpredictable; it may even look like 0 and still be a bug.",
+   "C": "C arrays have a fixed size.",
+   "D": "C does not check array bounds at compile time or at run time (in the usual case)."
+  }
+ },
+ {
+  "id": "G057",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int v[6] = {4, 8, 15, 16, 23, 42};\nint max = v[0];\nfor (int i = 1; i < 6; i++)\n    if (v[i] > max) max = v[i];\nprintf(\"%d\\n\", max);",
+  "explain": "Start max at v[0] (never at 0 for data that may be negative) and update whenever a bigger element is found.",
+  "type": "mcq",
+  "opts": [
+   "6",
+   "4",
+   "42",
+   "15"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "That is the number of elements, not the maximum value.",
+   "B": "4 is the starting guess; the loop replaces it with larger values.",
+   "D": "The loop continues to the end of the array."
+  }
+ },
+ {
+  "id": "G058",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a[4] = {1, 2, 3, 4};\nint sum = 0;\nfor (int i = 0; i < 4; i += 2)\n    sum += a[i];\nprintf(\"%d\\n\", sum);",
+  "explain": "i takes 0 and 2, so sum = a[0] + a[2] = 1 + 3 = 4.",
+  "type": "mcq",
+  "opts": [
+   "10",
+   "4",
+   "6"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "i increases by 2 so only every second element is used.",
+   "C": "Indices 0 and 2 are used: a[0] + a[2]."
+  }
+ },
+ {
+  "id": "G059",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a[6] = {4, 8, 15};\nint head = 2;\nfor (int k = 0; k < 4; k++) {\n    head = (head + 1) % 4;\n    printf(\"%d \", head);\n}",
+  "explain": "This is the ring-buffer index from Lecture 5: head = (head + 1) % N wraps 3 -> 0.",
+  "type": "mcq",
+  "opts": [
+   "2 3 0 1",
+   "3 4 5 6",
+   "3 0 1 2"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "head is incremented BEFORE it is printed, so the first value is 3.",
+   "B": "The % 4 wraps the index back to 0."
+  }
+ },
+ {
+  "id": "G060",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "stem": "Which statement about arrays in C is TRUE?",
+  "code": "",
+  "explain": "See the \"What you cannot do with arrays\" slide in Lecture 5. Always initialise: double v[N] = {0};",
+  "type": "mcq",
+  "opts": [
+   "if (a == b) compares the contents of two arrays",
+   "A local array declared without an initialiser contains garbage values.",
+   "Two arrays a and b can be copied with a = b;",
+   "An array automatically knows its own length at run time"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "It compares their addresses, not their contents.",
+   "C": "Arrays cannot be assigned; copy element by element.",
+   "D": "There is no stored length; pass it separately or use sizeof in the same scope."
+  }
+ },
+ {
+  "id": "G061",
+  "source": "Generated",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int m[2][3] = {{1, 2, 3}, {4, 5, 6}};\nprintf(\"%d %d\\n\", m[1][0], m[0][2]);",
+  "explain": "m[row][col]. Row 1 is {4,5,6} so m[1][0] = 4. Row 0 is {1,2,3} so m[0][2] = 3.",
+  "type": "mcq",
+  "opts": [
+   "1 6",
+   "4 3",
+   "4 6",
+   "2 4"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "m[1][0] is row 1, column 0.",
+   "C": "m[0][2] is row 0, column 2.",
+   "D": "The first index is the ROW and the second is the column."
+  }
+ },
+ {
+  "id": "G062",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "easy",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\nvoid bump(int x) { x = x + 1; }\nint main(void) {\n    int a = 5;\n    bump(a);\n    printf(\"%d\\n\", a);\n    return 0;\n}",
+  "explain": "Call by value: bump receives a copy of a. Changing x does not change a.",
+  "type": "mcq",
+  "opts": [
+   "0",
+   "1",
+   "6",
+   "5"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "a keeps its original value.",
+   "B": "a is 5 and is never changed by the call.",
+   "C": "The function changes its own copy only: C passes arguments by value."
+  }
+ },
+ {
+  "id": "G063",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "medium",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\nint add(int a, int b) { return a + b; }\nint main(void) {\n    printf(\"%d\\n\", add(add(1, 2), add(3, 4)));\n    return 0;\n}",
+  "explain": "Inner calls first: add(1,2) = 3 and add(3,4) = 7. Then add(3, 7) = 10.",
+  "type": "mcq",
+  "opts": [
+   "7",
+   "3",
+   "10"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "That is only add(3, 4).",
+   "B": "That is only add(1, 2); the outer call adds the two results."
+  }
+ },
+ {
+  "id": "G064",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "medium",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\nint counter(void) {\n    static int n = 0;\n    n++;\n    return n;\n}\nint main(void) {\n    counter();\n    counter();\n    counter();\n    printf(\"%d\\n\", counter());\n    return 0;\n}",
+  "explain": "static makes n live for the whole program. It increments on each call: 1, 2, 3, 4.",
+  "type": "mcq",
+  "opts": [
+   "1",
+   "0",
+   "4",
+   "3"
+  ],
+  "ans": "C",
+  "why": {
+   "A": "A static local is initialised only ONCE and keeps its value between calls.",
+   "B": "The counter was incremented by every call.",
+   "D": "The fourth call increments the value held after three calls."
+  }
+ },
+ {
+  "id": "G065",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "medium",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\nint x = 10;\nvoid f(void) {\n    int x = 3;\n    x++;\n}\nint main(void) {\n    f();\n    printf(\"%d\\n\", x);\n    return 0;\n}",
+  "explain": "The local x in f shadows the global x. main prints the global, which is unchanged: 10.",
+  "type": "mcq",
+  "opts": [
+   "10",
+   "11",
+   "4",
+   "3"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "f changes its LOCAL x, not the global.",
+   "C": "The x inside f is a different, local variable that shadows the global one.",
+   "D": "main prints the global x."
+  }
+ },
+ {
+  "id": "G066",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "hard",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\nint f(int n) {\n    if (n <= 1) return 1;\n    return n * f(n - 1);\n}\nint main(void) {\n    printf(\"%d\\n\", f(5));\n    return 0;\n}",
+  "explain": "f is the factorial function: 5! = 120.",
+  "type": "mcq",
+  "opts": [
+   "24",
+   "120",
+   "15",
+   "5"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "f(5) = 5 * f(4); f(4) is 24, so the result is 120.",
+   "C": "This multiplies, it does not add: 5 * 4 * 3 * 2 * 1.",
+   "D": "The recursion continues down to n = 1."
+  }
+ },
+ {
+  "id": "G067",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "medium",
+  "stem": "Why is a function prototype placed above main()?",
+  "code": "",
+  "explain": "This was Quiz 6. Without a prototype a call before the definition is an error in modern GCC.",
+  "type": "mcq",
+  "opts": [
+   "It runs the function before main starts",
+   "It tells the compiler the function's name, return type and parameter types so calls can be checked.",
+   "It makes the function run faster",
+   "It allocates memory for the return value"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "Functions run only when called.",
+   "C": "A prototype does not affect speed.",
+   "D": "It is only a declaration; no memory is reserved by it."
+  }
+ },
+ {
+  "id": "G068",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "hard",
+  "stem": "What does this code print on a 64-bit PC?",
+  "code": "#include <stdio.h>\nint length(double v[]) {\n    return (int)(sizeof(v) / sizeof(v[0]));\n}\nint main(void) {\n    double r[10] = {0};\n    printf(\"%d\\n\", length(r));\n    return 0;\n}",
+  "explain": "Array parameters decay to pointers. 8 / 8 = 1. Pass the length as an extra parameter (Lab 6 Task 2).",
+  "type": "mcq",
+  "opts": [
+   "0",
+   "1",
+   "80",
+   "10"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "The pointer size is 8 and so is sizeof(v[0]).",
+   "C": "That would be sizeof(r) inside main.",
+   "D": "Inside the function v is really a pointer, so sizeof(v) is the pointer size."
+  }
+ },
+ {
+  "id": "G069",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "medium",
+  "stem": "True or false: a function declared double f(double x) may reach its closing brace without a return statement and the caller always receives 0.0.",
+  "code": "",
+  "explain": "False. The value is undefined; -Wall warns \"control reaches end of non-void function\".",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "B"
+ },
+ {
+  "id": "G070",
+  "source": "Generated",
+  "topic": "Functions",
+  "difficulty": "medium",
+  "stem": "Why do embedded coding standards such as MISRA C forbid recursion?",
+  "code": "",
+  "explain": "Microcontrollers may have only a few kilobytes of stack.",
+  "type": "mcq",
+  "opts": [
+   "Each call uses stack memory, and a small microcontroller can run out without any warning.",
+   "The C standard does not allow recursion",
+   "Recursive functions cannot return values",
+   "A recursive function is always ten times slower"
+  ],
+  "ans": "A",
+  "why": {
+   "B": "Recursion is legal C.",
+   "C": "They can and often do.",
+   "D": "Speed is not the reason; stack use is."
+  }
+ },
+ {
+  "id": "G071",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "easy",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int x = 5;\nint *p = &x;\n*p = 8;\nprintf(\"%d\\n\", x);",
+  "explain": "p holds the address of x, so *p = 8 changes x.",
+  "type": "mcq",
+  "opts": [
+   "5",
+   "8",
+   "The address of x",
+   "0"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "*p = 8 writes through the pointer into x itself.",
+   "C": "%d prints the int value stored in x, not an address.",
+   "D": "x was assigned 5, then changed to 8."
+  }
+ },
+ {
+  "id": "G072",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int a = 2, b = 5;\nint *p = &a;\n*p = *p * 3;\np = &b;\n*p = *p + 1;\nprintf(\"%d %d\\n\", a, b);",
+  "explain": "First p points at a: a = 2 * 3 = 6. Then p moves to b: b = 5 + 1 = 6.",
+  "type": "mcq",
+  "opts": [
+   "3 6",
+   "2 5",
+   "6 5",
+   "6 6"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "*p * 3 with *p = 2 is 6.",
+   "B": "Both assignments go through p, so both variables change.",
+   "C": "After p = &b, the next write changes b."
+  }
+ },
+ {
+  "id": "G073",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "medium",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\nvoid swap(int *a, int *b) {\n    int t = *a;\n    *a = *b;\n    *b = t;\n}\nint main(void) {\n    int x = 1, y = 2;\n    swap(&x, &y);\n    printf(\"%d %d\\n\", x, y);\n    return 0;\n}",
+  "explain": "Passing &x and &y lets swap modify the caller's variables.",
+  "type": "mcq",
+  "opts": [
+   "1 2",
+   "2 2",
+   "1 1",
+   "2 1"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "The addresses are passed, so the caller's variables are exchanged.",
+   "B": "The temporary variable keeps the old value of x.",
+   "C": "b receives the saved original *a."
+  }
+ },
+ {
+  "id": "G074",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "medium",
+  "stem": "What does this code print? (Inside main(), with <stdio.h> and <stdint.h> included.)",
+  "code": "int v[4] = {10, 20, 30, 40};\nint *p = v;\nprintf(\"%d %d\\n\", *(p + 2), *p + 2);",
+  "explain": "*(p + 2) is v[2] = 30. *p + 2 has higher precedence on the dereference: (*p) + 2 = 12.",
+  "type": "mcq",
+  "opts": [
+   "30 30",
+   "20 12",
+   "12 30",
+   "30 12"
+  ],
+  "ans": "D",
+  "why": {
+   "A": "*p + 2 is (*p) + 2, which adds 2 to the VALUE 10.",
+   "B": "p + 2 moves two ELEMENTS, giving v[2].",
+   "C": "The values are in the wrong order: *(p + 2) = v[2] = 30 comes first, and *p + 2 = 12 second."
+  }
+ },
+ {
+  "id": "G075",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "medium",
+  "stem": "On a typical PC a double is 8 bytes. If &v[0] of a double array is 0x2000, the address of v[3] is 0x2000 + how many bytes? (decimal)",
+  "code": "",
+  "explain": "Pointer arithmetic moves by whole elements: 3 elements * 8 bytes = 24 bytes (0x2018).",
+  "type": "num",
+  "answer": "24"
+ },
+ {
+  "id": "G076",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "medium",
+  "stem": "After the declaration int *p; what does p hold before it is assigned?",
+  "code": "",
+  "explain": "Always initialise pointers: to an address, or to NULL.",
+  "type": "mcq",
+  "opts": [
+   "The value 0 (NULL) automatically",
+   "An indeterminate (garbage) address, so using *p is undefined behaviour.",
+   "The value of the last int variable declared",
+   "Nothing; it cannot be used at all"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "Local pointers are not set to NULL automatically.",
+   "C": "Nothing links p to any variable.",
+   "D": "It can be used once it is given an address."
+  }
+ },
+ {
+  "id": "G077",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "medium",
+  "stem": "True or false: scanf(\"%d\", &n) needs the & because scanf must change n, so it needs the address of n.",
+  "code": "",
+  "explain": "True. Without & scanf receives the value of n and treats it as an address.",
+  "type": "tf",
+  "opts": [
+   "True",
+   "False"
+  ],
+  "ans": "A"
+ },
+ {
+  "id": "G078",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "hard",
+  "stem": "What does this code print?",
+  "code": "#include <stdio.h>\n#include <stdint.h>\nvoid gpio_toggle(uint8_t *port, int pin) { *port ^= (uint8_t)(1u << pin); }\nint main(void) {\n    uint8_t a = 0xF0, b = 0x00;\n    gpio_toggle(&a, 7);\n    gpio_toggle(&b, 7);\n    gpio_toggle(&b, 0);\n    printf(\"0x%02X 0x%02X\\n\", (unsigned)a, (unsigned)b);\n    return 0;\n}",
+  "explain": "a = 0xF0 with bit 7 toggled becomes 0x70. b becomes 0x80 then 0x81.",
+  "type": "mcq",
+  "opts": [
+   "0xF0 0x00",
+   "0x70 0x81",
+   "0x70 0x80",
+   "0x70 0x01"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "Each toggle flips the chosen bit in the port that was passed.",
+   "C": "b is toggled twice: bits 7 and 0 are both set.",
+   "D": "b has both bit 7 and bit 0 set."
+  }
+ },
+ {
+  "id": "G079",
+  "source": "Generated",
+  "topic": "Pointers",
+  "difficulty": "hard",
+  "stem": "Why is a pointer to a hardware status register declared volatile?",
+  "code": "",
+  "explain": "Without volatile an optimising compiler may cache the register value and loop forever waiting for a ready bit.",
+  "type": "mcq",
+  "opts": [
+   "It makes the register read faster",
+   "The hardware can change the value at any time, so the compiler must read it again every time.",
+   "It is required for any pointer to work",
+   "It stops the program writing to the register"
+  ],
+  "ans": "B",
+  "why": {
+   "A": "volatile prevents optimisations; it never speeds anything up.",
+   "C": "Normal pointers do not need volatile.",
+   "D": "That is const, not volatile."
+  }
+ }
+]

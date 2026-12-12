@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C Programming Exam Prep Simulator</title>
+<link rel="stylesheet" href="vendor/codemirror.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="#/"><img src="img/logo.png" alt="KNUST Virtual Classroom"></a>
+  <nav id="nav">
+    <a href="#/" data-r="">Dashboard</a>
+    <a href="#/coding" data-r="coding">Coding questions</a>
+    <a href="#/dashboard" data-r="dashboard">Progress</a>
+    <a href="#/report" data-r="report">Report</a>
+    <a href="#/sandbox" data-r="sandbox">Sandbox</a>
+  </nav>
+</header>
+<main id="app"><p class="loading">Loading question banks&hellip;</p></main>
+<div id="toast" class="toast" hidden></div>
+<script src="vendor/codemirror.js"></script>
+<script src="vendor/clike.js"></script>
+<script src="vendor/addon/matchbrackets.js"></script>
+<script src="vendor/addon/closebrackets.js"></script>
+<script src="vendor/addon/active-line.js"></script>
+<script src="js/util.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/store.js"></script>
+<script src="js/objective.js"></script>
+<script src="js/coding.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/launcher.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/report.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
