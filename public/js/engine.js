@@ -8,7 +8,6 @@ const Engine = (() => {
 
   function startCompiler() {
     if (ready) return ready;
-    U.toast('Loading the in-browser C compiler (about 60 MB, first time only)...');
     ccw = new Worker('wasm/cc-worker.js');
     ready = new Promise((res) => {
       ccw.onmessage = (e) => {
@@ -48,15 +47,19 @@ const Engine = (() => {
   }
   async function judge(q, code) {
     const results = []; let info = null;
+    const runs = [];
     for (const t of q.tests) {
       const src = code + (q.harness ? '\n' + (t.harness != null ? t.harness : q.harness[0] || '') : '');
       const c = await compile(src);
       if (!info) info = { ok: c.ok, output: c.output };
       if (!c.ok) { info = { ok: false, output: c.output }; break; }
-      const r = await execute(c.wasm, t.input || '', 3000);
-      const pass = !r.timedOut && norm(r.stdout) === norm(t.expected) && r.code === 0;
-      results.push({ pass, hidden: !!t.hidden, input: t.hidden ? null : t.input, expected: t.hidden ? null : t.expected, actual: t.hidden ? null : r.stdout.slice(0, 3000), status: r.status, weight: t.weight || 1, ms: r.ms });
+      // all tests of one question run at the same time, each in its own worker
+      runs.push(execute(c.wasm, t.input || '', 3000).then((r) => {
+        const pass = !r.timedOut && norm(r.stdout) === norm(t.expected) && r.code === 0;
+        return { pass, hidden: !!t.hidden, input: t.hidden ? null : t.input, expected: t.hidden ? null : t.expected, actual: t.hidden ? null : r.stdout.slice(0, 3000), status: r.status, weight: t.weight || 1, ms: r.ms };
+      }));
     }
+    results.push(...(await Promise.all(runs)));
     return { compile: info, results };
   }
   const byId = (id) => coding.find((x) => x.id === id);
@@ -74,6 +77,7 @@ const Engine = (() => {
     try { const r = await fetch('api/health'); if (r.ok && (await r.json()).ok) return 'server'; } catch (e) { /* no server */ }
     coding = await (await fetch('data/coding_pages.json')).json();
     U.api = api;
+    startCompiler(); // preload in the background while the student reads the question
     return 'browser';
   }
   return { install };

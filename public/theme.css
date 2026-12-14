@@ -160,3 +160,6 @@ button,input,select,textarea,.btn,.CodeMirror-hints{font-family:inherit}
   .navfab:not(.r){display:flex;position:fixed;top:84px;left:-16px;width:44px;height:44px;padding:0 10px 0 0;border-radius:50%;justify-content:flex-end;align-items:center;border:0;background:#e9ecef;color:#1d2125;box-shadow:0 1px 4px rgba(0,0,0,.25);z-index:30;cursor:pointer}
   .navfab:not(.r) svg{width:20px;height:20px}.navfab.r{display:none}
 }
+
+.todo{margin:4px 0 8px;padding-left:22px}.todo li{margin:3px 0}
+.prob pre.walk{font:13px/1.5 var(--mono);background:#fff8e1;border-color:#e9d9a0;white-space:pre-wrap}

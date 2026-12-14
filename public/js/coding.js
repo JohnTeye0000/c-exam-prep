@@ -66,10 +66,12 @@ const Coding = (() => {
     return `<span class="lvl lvl${q.level}">LEVEL ${q.level} &middot; ${['', 'Foundation', 'Intermediate', 'Examination challenge'][q.level]}</span> <span class="badge">${U.esc(q.lec)}</span>
       <h2>${U.esc(q.id)}: ${U.esc(q.title)}</h2>
       <p style="white-space:pre-wrap">${U.esc(q.statement)}</p>
+      ${q.todo ? `<h4>What your program must do</h4><ol class="todo">${q.todo.map((t) => `<li>${U.esc(t)}</li>`).join('')}</ol>` : ''}
       <h4>Input</h4><pre>${U.esc(q.inp)}</pre><h4>Output</h4><pre>${U.esc(q.out)}</pre>
       ${q.constraints ? `<h4>Constraints / notes</h4><pre>${U.esc(q.constraints)}</pre>` : ''}
       ${q.sample_main ? `<h4>main() supplied for you (hidden tests use different values)</h4>${U.codeBlock(q.sample_main)}<p class="small muted">Write only the requested functions. The Run button appends the sample main for you.</p>` : ''}
       ${samples}
+      ${q.walk ? `<h4>Worked example (how the input becomes the output)</h4><pre class="walk">${U.esc(q.walk)}</pre>` : ''}
       <h4>Marking</h4><p class="small">${q.nTests} tests (${q.nHidden} hidden), ${MARKS} marks. A program that merely compiles scores 0: the output must match.</p>
       <p class="small muted">Origin: ${U.esc(q.basis)}. Generated practice question, not an original VClass question.</p>`;
   }

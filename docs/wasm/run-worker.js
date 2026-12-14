@@ -1,13 +1,13 @@
 // Runner worker: executes one compiled program with its stdin; the main thread kills it on timeout.
-self.importScripts('shared.js');
+self.importScripts('shared.js', 'loader.js');
 const BASE = self.location.href.replace(/[^/]*$/, '');
 self.onmessage = async (e) => {
   const { wasm, stdin } = e.data; const t0 = Date.now();
   let out = '', err = '', size = 0, over = false;
   const memfs = new API.MemFS({
-    compileStreaming: async (f) => WebAssembly.compile(await (await fetch(BASE + f)).arrayBuffer()),
+    compileStreaming: (f) => loadModule(BASE + f),
     hostWrite: (s, fd) => { size += s.length; if (size > 200000) { over = true; throw new Error('Output limit exceeded'); } if (fd === 2) err += s; else out += s; },
-    memfsFilename: 'memfs', stdinStr: stdin || '',
+    memfsFilename: 'memfs.wasm', stdinStr: stdin || '',
   });
   await memfs.ready;
   memfs.setStdinStr(stdin || '');

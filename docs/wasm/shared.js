@@ -690,14 +690,19 @@ class API {
   async buildC(source) {
     await this.ready;
     this.memfs.addFile('main.c', source);
+    const T0 = performance.now();
     const clang = await this.getModule(this.clangFilename);
+    const T1 = performance.now();
     await this.run(clang, 'clang', '-cc1', '-emit-obj', ...this.clangCommonArgs, '-Wall', '-Wno-main-return-type',
                    '-O0', '-o', 'main.o', '-x', 'c', 'main.c');
+    const T2 = performance.now();
     if (this.lastApp.exitCode !== 0) return null;
     const lld = await this.getModule(this.lldFilename);
+    const T3 = performance.now();
     const libdir = 'lib/wasm32-wasi';
     await this.run(lld, 'wasm-ld', '--no-threads', '--export-dynamic', '-z', 'stack-size=1048576',
                    `-L${libdir}`, `${libdir}/crt1.o`, 'main.o', '-lc', '-o', 'a.wasm');
+    this.timing = { loadClang: Math.round(T1 - T0), clang: Math.round(T2 - T1), loadLld: Math.round(T3 - T2), lld: Math.round(performance.now() - T3) };
     if (this.lastApp.exitCode !== 0) return null;
     const c = this.memfs.getFileContents('a.wasm');
     return c.slice().buffer;
